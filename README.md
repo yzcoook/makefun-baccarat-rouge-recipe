@@ -12,7 +12,7 @@ A tiny Python program that writes one DIY Baccarat Rouge 540 home recipe — saf
 python3 main.py
 ```
 
-Writes the recipe to `/output/entry.txt` (996 characters, UTF-8).
+Writes the recipe to `/output/entry.txt` (998 characters, UTF-8).
 
 ---
 
